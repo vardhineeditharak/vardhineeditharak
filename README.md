@@ -1,6 +1,9 @@
 <h1 align="center">Hey there, I'm Tharak 👋</h1>
-<h3 align="center">CS Undergrad</h3>
-<h3 align="center">Coding my way through ideas 🤖💻</h3>
+<h3 align="center">CS Undergrad | Developer | Builder</h3>
+<p align="center">
+  Turning ideas into software, experimenting with AI, 
+  and building things just to see how they work.
+</p>
 
 ---
 
@@ -11,13 +14,13 @@
   <img src="https://komarev.com/ghpvc/?username=vardhineeditharak&label=Profile%20views&color=0e75b6&style=flat" alt="vardhineeditharak" />
 </p>
 
-* 🔭 Building **AI-powered apps and random ideas that seem worth building**
-* 🤖 Exploring **AI-assisted development, vibe coding & AI agents**
+* 🔭 Building **AI-powered applications and experimental projects**
+* 🤖 Exploring **AI agents, AI-assisted development & vibe coding**
 * 💻 Working with **TypeScript, React, Next.js, Python & Node.js**
-* 🧠 Turning ideas into working software with **AI + code**
-* 🚀 Currently building **AI tools, full-stack apps & distributed systems**
-* 🌐 Portfolio: [Coming Soon]
-* ⚡ Fun fact: I like building projects just to understand how things work
+* 🧩 Interested in **distributed systems, real-time collaboration & developer tools**
+* 🚀 Currently experimenting with **AI tools and full-stack applications**
+* 🌐 Portfolio: [vardhineeditharak.runs-on.dev](https://vardhineeditharak.runs-on.dev/)
+* ⚡ Fun fact: I build projects to understand how things actually work.
 
 <div align="center">
 
